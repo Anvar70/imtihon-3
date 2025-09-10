@@ -1,0 +1,171 @@
+.box{
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+    align-items: center;
+}
+.box1{
+    margin-left: 800px;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 12px 24px;
+width: 156px;
+height: 41px;
+background: #101010;
+border-radius: 6px;
+color: white;
+text-align: center;
+align-items: center;
+
+}
+
+.h1{
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 56px;
+line-height: 140%;
+color: #101010;
+
+}
+
+.button{
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 20px 40px;
+width: 168px;
+height: 59px;
+background: #1AAB7B;
+border-radius: 6px;
+
+}
+
+.box3{
+display: flex;
+width: 2000px;
+height: 500px;
+padding: 0px;
+gap: 40px;
+
+
+
+}
+
+iframe{
+width: 592px;
+height: 334px;
+
+
+}
+
+.box2{
+    display: flex;
+    flex-direction: column;
+    width: 870px;
+height: 333px;
+}
+
+.box7{
+box-sizing: border-box;
+width: 384px;
+height: 358px;
+background: #F2F4F6;
+border: 2px solid #E1E7ED;
+border-radius: 6px;
+padding: 10px;
+
+}
+
+.box6{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-left: 20px;
+}
+
+h3{
+    padding-top: 45px;
+    padding-left: 30px;
+}
+
+.box8{
+    background-image: url(17257c61b848628eeb64f10c1f482315974a61cc.png);
+width: 1216px;
+height: 515px;
+}
+
+.box12{
+width: 565px;
+height: 434px;
+opacity: 0.9;
+background-color: #101010;
+margin-top: 100px;
+margin-left: 360px;
+color: white;
+
+
+
+}
+
+.butt{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 20px 40px;
+gap: 10px;
+background: #1AAB7B;
+border-radius: 6px;
+color: white;
+margin-left: 200px;
+
+}
+
+.box10{
+width: 1440px;
+height: 220px;
+background: #101010;
+color: white;
+padding-top: 60px;
+display: flex;
+gap: 20px;
+text-align: end;
+
+}
+
+.img{
+width: 23.98px;
+height: 23.98px;
+background-color: white;
+
+}
+
+.h123:hover{
+    opacity: 0.7;
+}
+
+.h123:active{
+    opacity: 0.9;
+}
+
+.button:hover{
+    background-color: white;
+    color: green;
+}
+
+.button:active{
+    opacity: 0.2;
+}
+
+.box1:hover{
+    background-color: white;
+    border: 1px solid green;
+    color: green;
+}
+
+.box7:hover{
+    background-color: greenyellow;
+    color: white;
+}
